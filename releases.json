@@ -39,24 +39,24 @@
       ]
     },
     "3": {
-      "version": "3.0.0",
-      "release_date": "2026-10-18T18:53:50Z",
-      "download_url": "https://github.com/travisccook/DroidNetSignalBooster-releases/releases/download/v3.0.0/droidnet-update-3.0.0.zip",
-      "checksum_sha256": "c317bc9b0b871fb590cde74161ca5a565e6427153a9e752ac1860da6afafdc1f",
-      "size_bytes": 156664039,
-      "release_notes_url": "https://github.com/travisccook/DroidNetSignalBooster-releases/releases/tag/v3.0.0",
+      "version": "3.5.0",
+      "release_date": "2026-12-29T01:01:49Z",
+      "download_url": "https://github.com/travisccook/DroidNetSignalBooster-releases/releases/download/v3.5.0/droidnet-update-3.5.0.zip",
+      "checksum_sha256": "3c4459652591719275be3f6c057fd90e491e96b1440eeeefae31eb2be24b06da",
+      "size_bytes": 163167644,
+      "release_notes_url": "https://github.com/travisccook/DroidNetSignalBooster-releases/releases/tag/v3.5.0",
       "min_version": "3.0.0",
       "changelog": [
-        "3.0's headlines: HCR management, flourishes, and DroidNet forks of community firmware for deeper integration.",
-        "HCR tab: back up, edit and add sounds to your HCR's SD card from the browser, without opening the droid.",
-        "Flourishes: the dome and pie panels move along with HCR sounds, started by a WCB command (`@F`).",
-        "Droid tab: a WDP card shows every WCB in the droid, its firmware and what each serial port has.",
-        "CHiRP tab: find your CHiRP board and manage its sounds and settings.",
-        "SHADOW tab: edit the droid controller's button map (needs DroidNet-SHADOW-C2B5 on SHADOW).",
-        "HoloFan tab: a clip library with previews, sync to the fan, and a Create studio (needs DroidNet-HoloFan).",
-        "Media Editor: crop, trim, fade, convert and split videos and sounds, then send sounds to the HCR or CHiRP.",
-        "Comlink View: a phone-friendly remote with your command buttons, synced with the Comlink iOS app.",
-        "WCB: the Wizard and board firmware move to Greg Hulette's WCB 7.0.1, including over-the-air updates."
+        "Cantina Studio: a guided Setup finds your panels and matches them to the beat, so a song's hits land on it.",
+        "Cantina Studio: a clearer page, a new beat model, and a STOP that also works from another phone or computer.",
+        "Comlink: Home, a control screen you build yourself from buttons, sliders, switches and live readouts.",
+        "Backups: the droid's Boosters keep each other's backup, and a fresh SD card comes back as it was.",
+        "WCB: the Wizard and the board firmware move to Greg Hulette's WCB 7.2.1, with room for far more stored commands.",
+        "HCR: works with HCR's Astromech Vocalizer V7, and can install it or go back to V5 for you.",
+        "Maestro: choose the servo on each channel; saved sequences can follow a servo's new Min and Max.",
+        "Flthy tab: set your holoprojectors' servo positions while you watch them move, without reflashing the board.",
+        "Astromech Assistant: connect an AI assistant to the droid. It is off until you switch it on.",
+        "The hotspot, your saved lists and updates cope better with a power cut, and websites can't change your Booster."
       ]
     }
   },
